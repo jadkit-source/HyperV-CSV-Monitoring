@@ -1,0 +1,45 @@
+Event ID: 4201
+Level: Warning
+Source: HyperVCSVMonitor
+
+Cluster=HV-CLUSTER01
+Node=HVNODE02
+CSV=Cluster Virtual Disk (CSV01)
+Path=C:\ClusterStorage\Volume1
+Status=Warning
+UsedPercent=84.7
+FreeGB=784.3
+TotalGB=5120.0
+WarningPercent=80
+CriticalPercent=90
+
+---
+
+Event ID: 4202
+Level: Error
+Source: HyperVCSVMonitor
+
+Cluster=HV-CLUSTER01
+Node=HVNODE03
+CSV=Cluster Virtual Disk (CSV03)
+Path=C:\ClusterStorage\Volume3
+Status=Critical
+UsedPercent=93.4
+FreeGB=337.9
+TotalGB=5120.0
+WarningPercent=80
+CriticalPercent=90
+
+---
+
+Event ID: 4100
+Level: Information
+Source: HyperVCSVMonitor
+
+Cluster=HV-CLUSTER01
+Node=HVNODE02
+CSV=Cluster Virtual Disk (CSV01)
+Path=C:\ClusterStorage\Volume1
+Status=Healthy
+UsedPercent=76.1
+Message=CSV capacity returned to healthy state.

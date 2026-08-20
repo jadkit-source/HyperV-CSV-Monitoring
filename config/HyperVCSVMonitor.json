@@ -1,0 +1,8 @@
+{
+  "WarningPercent": 80,
+  "CriticalPercent": 90,
+  "RepeatAlertMinutes": 60,
+  "EmitHealthyEvents": false,
+  "EventLogName": "Application",
+  "EventSource": "HyperVCSVMonitor"
+}
